@@ -1,0 +1,2 @@
+Architecture & Design Decisions
+Question: How would you design a containerization strategy for migrating a complex monolithic application to containers? What factors would you consider, and what would be your phased approach?

@@ -1,0 +1,71 @@
+1st Technical Round Q: I am given two details about person. Its name and the time when he or she called. I need to arrange them as per the way we see in contacts.(Most recent calls at first) if there are multiple calls made then show the count. After this question I was asked about OOPs, Basic .NET concepts, and projects I have worked on previous employment 2nd Technical Round The pattern was same but this time the projects that had to explained was by help of system design along with advanced OOPs, .NET and DBMS, I was also asked about different type of development approach (TDD and DDD) which ended with a question related to SQL.
+
+
+subarray of sum k middle node of linked list
+
+Which is your favourite Sorting Algorithm?
+
+Brief Introduction, DSA questions(coding), Design a railway ticketing system, web development projects questions
+
+coffee machine
+
+Add numbers given in form of linked list.
+
+OSI
+
+Coding questions on graphs and heap.
+Reverse a linklist, rotate a array
+
+Chhose two distinct numbers from an array and the GCD of the two numbers must not be a prime.
+
+Write a program to find minimum shortest path using graphs dsa
+Write a program to swap two numbers without using third variable. By using this swapping technique sort the array
+
+Basics of Angular and ReactJS to test the skill level in Front-end Technologies
+
+Lifecycle methods in Angular to understand the whole process
+
+Javascript basics are touched down with some problems and some Usages
+
+Give you a problem and expect to find a solution you have to write the POC, complete it ASAP. Don't waste time.
+
+A Basics of SQL which is like indexing, SQL vs NoSQL etc..,
+
+Given a 2GB file and RAM size is 1GB. Design an algorithm to sort the file.
+
+SDLC life cycle dbms concepts OS algorithms implementation SQL queries easy coding question
+
+coding ques-Find kth Largest element in array
+
+CS Fundamentals - OS DBMS Sorting Algorithms Implement LRU Cache
+
+Find LCM of n numbers.
+
+Design principles SOLID, GRASP etc.
+
+LeetCode 16: 3 Sum Closest
+
+https://medium.com/@rhythm6194/interview-experience-for-the-power-programmer-specialist-programmer-role-at-infosys-mean-mern-858d3831693b
+
+DSA & Project specific questions:
+
+What is the time complexity of bubble sort?
+What is binary search and linear search?
+What are BFS and DFS?
+What are stack and queue?
+2–3 questions related to the project mentioned in my resume
+
+Describe a sorting technique.
+
+Algorithms
+Ans. Bubble Sort is a simple sorting algorithm that repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the wrong order.
+Compare each pair of adjacent elements in the array and swap them if they are in the wrong order
+
+Repeat this process for each element in the array until no swaps are needed
+
+Time complexity of O(n^2) makes it inefficient for large datasets
+
+
+https://www.ambitionbox.com/interviews/infosys-interview-questions/power-programmer
+
+

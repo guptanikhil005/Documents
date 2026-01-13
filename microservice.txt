@@ -1,0 +1,82 @@
+Here’s a concise explanation of common microservice design patterns:
+
+1. **API Gateway Pattern**
+   A single entry point that routes client requests to appropriate microservices. It handles authentication, rate limiting, and request aggregation.
+
+2. **Circuit Breaker Pattern**
+   Prevents cascading failures by cutting off requests to a service when it’s unresponsive. It restores connectivity after the service recovers.
+
+3. **Service Discovery Pattern**
+   Services register with a registry, and other services use it to find and communicate with them dynamically. This ensures decoupling and flexibility in scaling.
+
+4. **Database per Service Pattern**
+   Each microservice manages its own database to ensure loose coupling. It avoids cross-service dependencies but may introduce data consistency challenges.
+
+5. **Strangler Pattern**
+   Gradually migrates functionality from a monolith to microservices by deploying new services alongside the old system. Eventually, the monolith is replaced.
+
+6. **Event Sourcing Pattern**
+   Instead of storing current state, services store a sequence of events. These events can reconstruct the system's state, supporting complex business logic.
+
+7. **Saga Pattern**
+   Manages distributed transactions by breaking them into smaller steps across services. Each step has a compensating action to undo changes if needed.
+
+8. **Bulkhead Pattern**
+   Isolates services or resources into separate pools to prevent a failure in one part from impacting the whole system. This improves fault tolerance.
+
+9. **Sidecar Pattern**
+   Runs auxiliary components (e.g., logging, monitoring) alongside the primary service. The sidecar shares the service’s lifecycle but operates independently.
+
+10. **Choreography Pattern**
+    Services communicate through events without a central coordinator. This promotes flexibility, but tracking workflows can become complex.
+
+11. **Orchestration Pattern**
+    A central orchestrator directs the interactions between services to complete workflows. It simplifies coordination but adds a potential single point of failure.
+
+
+
+Here are common microservice design patterns, each explained in two lines with relevant tools:
+
+1. **API Gateway Pattern**
+   A single entry point for routing, security, and aggregation of requests.
+   **Tools:** Kong, NGINX, Spring Cloud Gateway, Zuul.
+
+2. **Circuit Breaker Pattern**
+   Prevents cascading failures by stopping requests to failing services and retrying later.
+   **Tools:** Resilience4j, Netflix Hystrix, Sentinel.
+
+3. **Service Discovery Pattern**
+   Services register and discover each other dynamically via a registry.
+   **Tools:** Eureka, Consul, Zookeeper, Spring Cloud Service Discovery.
+
+4. **Database per Service Pattern**
+   Each service manages its own database to ensure autonomy and loose coupling.
+   **Tools:** MySQL, PostgreSQL, MongoDB, DynamoDB.
+
+5. **Strangler Pattern**
+   Gradually replaces legacy systems with new microservices by routing parts of traffic.
+   **Tools:** AWS API Gateway, Kong, NGINX, Kubernetes Ingress.
+
+6. **Event Sourcing Pattern**
+   Captures system changes as events to reconstruct state and support complex flows.
+   **Tools:** Kafka, RabbitMQ, Event Store.
+
+7. **Saga Pattern**
+   Manages distributed transactions with compensating actions for rollback scenarios.
+   **Tools:** Axon Framework, Camunda, Netflix Conductor.
+
+8. **Bulkhead Pattern**
+   Isolates services/resources to prevent failures from impacting the entire system.
+   **Tools:** Resilience4j, Istio, Hystrix.
+
+9. **Sidecar Pattern**
+   Runs auxiliary tasks (logging, monitoring) alongside the main service.
+   **Tools:** Istio, Envoy, Linkerd.
+
+10. **Choreography Pattern**
+    Uses event-driven communication where services react to events asynchronously.
+    **Tools:** Kafka, RabbitMQ, NATS.
+
+11. **Orchestration Pattern**
+    A central orchestrator manages service interactions to complete workflows.
+    **Tools:** Camunda, Netflix Conductor, Temporal, Kubernetes.

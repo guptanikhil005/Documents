@@ -1,0 +1,19 @@
+graph TD
+    A[Client] -->|Request| B(API Gateway)
+    B -->|Route| C[Notification Service]
+    C -->|Publish| D[Message Queue]
+    D -->|Consume| E[Email Worker]
+    D -->|Consume| F[SMS Worker]
+    D -->|Consume| G[Push Notification Worker]
+    C -->|Store| H[(Notification Database)]
+    E -->|Send| I[Email Provider]
+    F -->|Send| J[SMS Provider]
+    G -->|Send| K[Push Notification Provider]
+    L[Config Server] -->|Configure| C
+    L -->|Configure| E
+    L -->|Configure| F
+    L -->|Configure| G
+    M[Service Discovery] --- C
+    M --- E
+    M --- F
+    M --- G
